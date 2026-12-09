@@ -1,0 +1,1 @@
+package demo;import org.springframework.data.jpa.repository.JpaRepository;import org.springframework.data.domain.*;interface ProductRepository extends JpaRepository<Product,Long>{Page<Product> findByNameContainingIgnoreCase(String name,Pageable pageable);}
